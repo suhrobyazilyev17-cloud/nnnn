@@ -1,0 +1,40 @@
+*{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none}
+html,body{height:100%;overflow:hidden;background:#17212b;color:#f2f5f3;font-family:system-ui,sans-serif}
+.s{position:fixed;inset:0;display:none;padding:max(14px,env(safe-area-inset-top)) 16px max(14px,env(safe-area-inset-bottom))}
+.on{display:block}
+button,input{font:inherit;border:0;border-radius:10px;padding:13px 18px}
+button{background:#2f4152;color:#fff;font-weight:700}
+.y{background:#ffc53d;color:#17212b}
+input{width:100%;background:#fff;color:#111;user-select:text;-webkit-user-select:text}
+.col{display:flex;flex-direction:column;gap:10px;max-width:340px;margin:auto;height:100%;justify-content:center;overflow:auto}
+#top{display:flex;gap:10px;align-items:center}
+#av{width:56px;height:56px;border-radius:50%;border:3px solid #ffc53d;object-fit:cover;background:#2f4152}
+#nick{width:170px}
+#gun{position:absolute;left:8%;top:30%;width:min(70%,420px)}
+#play{position:absolute;right:20px;bottom:24px;font-size:28px;padding:16px 46px}
+#edit{position:absolute;left:20px;bottom:30px}
+#game{padding:0}
+#v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#c{position:absolute;inset:0}
+.hud{position:absolute;background:#000a;border-radius:8px;padding:7px 12px;font-weight:700}
+#hp{left:12px;top:12px}#sc{right:12px;top:12px}#msg{left:50%;top:64px;transform:translateX(-50%);white-space:nowrap;font-size:14px}
+.ctl{position:absolute;width:76px;height:76px;border-radius:50%;background:#000a;border:3px solid #fff;touch-action:none;padding:0;font-size:13px}
+#fire{background:#e5484dcc}
+#done,#exit{position:absolute;left:50%;transform:translateX(-50%);bottom:8px;padding:9px 16px}
+
+#home{background:radial-gradient(circle at 45% 48%,#3d566d,#0d141b 70%)}
+#gun{left:4%;top:26%;width:min(84%,520px);filter:drop-shadow(0 24px 18px #000a);animation:float 3.5s ease-in-out infinite}
+#play{animation:pulse 1.6s infinite}
+.s.on{animation:in .35s}
+button:active{transform:scale(.92)}
+#exit:active,#done:active{transform:translateX(-50%) scale(.92)}
+#hand{position:absolute;right:-12%;bottom:4%;width:min(75%,440px);transform:rotate(28deg);pointer-events:none;transition:right .25s}
+#hand #gun{position:static;width:100%;animation:float 2.8s ease-in-out infinite}
+#hand.aim{right:8%}
+.flash{position:absolute;left:-12%;top:8%;width:30%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#fff,#ffd54a 35%,#ff6a0000 70%)}
+.bit{position:absolute;width:9px;height:9px;border-radius:2px;background:#ffb02e;pointer-events:none}
+#hurt{position:absolute;inset:0;box-shadow:inset 0 0 90px 30px #e00;opacity:0;pointer-events:none}
+@keyframes float{50%{translate:0 -12px;rotate:-2deg}}
+@keyframes pulse{50%{box-shadow:0 0 0 14px #ffc53d00,0 0 30px #ffc53d}}
+@keyframes in{from{opacity:0;scale:1.05}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
