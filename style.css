@@ -38,3 +38,25 @@ button:active{transform:scale(.92)}
 @keyframes pulse{50%{box-shadow:0 0 0 14px #ffc53d00,0 0 30px #ffc53d}}
 @keyframes in{from{opacity:0;scale:1.05}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* yotiq ekran */
+#turn{display:none;position:fixed;inset:0;z-index:99;background:#0d141b;place-content:center;text-align:center;font-size:22px}
+#turn b{font-size:70px;animation:spin 2s infinite}
+@media(orientation:portrait) and (pointer:coarse){#turn{display:grid}}
+@keyframes spin{50%,100%{rotate:-90deg}}
+#home{background:linear-gradient(#ffffff0d 1px,#0000 1px) 0 0/100% 38px,linear-gradient(90deg,#ffffff0d 1px,#0000 1px) 0 0/38px 100%,radial-gradient(circle at 40% 55%,#46647f,#0a1016 70%);animation:grid 3s linear infinite}
+@keyframes grid{to{background-position:0 38px,38px 0,0 0}}
+#gun{left:14%;top:24%;width:min(52%,440px)}
+#ttl{position:absolute;right:20px;top:18px;font-size:34px;letter-spacing:6px;color:#ffc53d;text-shadow:0 0 18px #ffc53d;animation:glow 2s infinite}
+@keyframes glow{50%{text-shadow:0 0 36px #ff7a00;scale:1.04}}
+#mus{position:absolute;left:250px;bottom:30px;background:#2f4152;border-radius:10px;padding:13px 18px;font-weight:700}
+button{box-shadow:0 4px 0 #0006,inset 0 1px #fff4}
+.col button{animation:slide .4s backwards}
+.col button:nth-child(2){animation-delay:.08s}.col button:nth-child(3){animation-delay:.16s}
+@keyframes slide{from{translate:-60px;opacity:0}}
+#hand{right:auto;left:50%;bottom:-8%;width:auto;height:66%;aspect-ratio:1;transform:translateX(-12%) rotate(-24deg);transition:transform .25s}
+#hand svg{width:100%;height:100%;filter:drop-shadow(0 8px 10px #0008);animation:float 3s ease-in-out infinite}
+#hand.aim{right:auto;transform:translateX(-50%) rotate(0)}
+.flash{left:35%;top:-6%}
+#v{transition:transform .25s}
+.pop{position:absolute;left:52%;top:40%;font:900 30px system-ui;color:#ffc53d;text-shadow:0 2px 6px #000;pointer-events:none}
