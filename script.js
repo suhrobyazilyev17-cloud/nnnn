@@ -134,3 +134,4 @@ act.aim=()=>{aim0();hand.classList.toggle('aim',zoom>1);tone(700,.06)};
 act.rel=()=>{const was=reloading;rel0();if(!reloading||was)return;tone(300,.08);setTimeout(()=>tone(450,.08),700);setTimeout(()=>{noise(.08,.6,5000);tone(800,.1)},1400);
  kick(hand,[{},{translate:'0 150px',rotate:'30deg',offset:.3},{translate:'0 110px',rotate:'-12deg',offset:.7},{}],1500)};
 let oldHp=hp,oldSc=0;hud=()=>{hud0();if(hp<oldHp){noise(.25,.7,400);kick($('hurt'),[{opacity:.9},{opacity:0}],500)}if(score>oldSc){tone(1200,.15,'sine',.3);pop('+'+(score-oldSc))}oldHp=hp;oldSc=score};
+addEventListener('click',()=>{if(!document.fullscreenElement)wide()});
